@@ -1,0 +1,13 @@
+{
+  "name": "circular_path",
+  "flights": [
+    [0, 1, 100],
+    [1, 2, 100],
+    [2, 0, 100],
+    [0, 3, 500]
+  ],
+  "source": 0,
+  "destination": 3,
+  "max_stops": 3,
+  "expected": 500
+}

@@ -1,0 +1,13 @@
+{
+  "name": "duplicate_edges_different_costs",
+  "flights": [
+    [0, 1, 500],
+    [0, 1, 100],
+    [1, 2, 100]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 1,
+  "expected": 200,
+  "cities": 3
+}

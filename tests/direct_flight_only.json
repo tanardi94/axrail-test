@@ -1,0 +1,13 @@
+{
+  "name": "direct_flight_only",
+  "flights": [
+    [0, 1, 500],
+    [0, 2, 100],
+    [1, 2, 50]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 0,
+  "expected": 100,
+  "cities": 3
+}

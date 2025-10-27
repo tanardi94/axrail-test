@@ -1,0 +1,13 @@
+{
+  "name": "backward_edges",
+  "flights": [
+    [1, 0, 100],
+    [2, 1, 100],
+    [3, 2, 100]
+  ],
+  "source": 0,
+  "destination": 3,
+  "max_stops": 5,
+  "expected": -1,
+  "cities": 4
+}

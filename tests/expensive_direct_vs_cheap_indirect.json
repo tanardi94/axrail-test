@@ -1,0 +1,14 @@
+{
+  "name": "expensive_direct_vs_cheap_indirect",
+  "flights": [
+    [0, 3, 1000],
+    [0, 1, 100],
+    [1, 2, 100],
+    [2, 3, 100]
+  ],
+  "source": 0,
+  "destination": 3,
+  "max_stops": 3,
+  "expected": 300,
+  "cities": 4
+}

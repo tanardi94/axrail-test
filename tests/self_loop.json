@@ -1,0 +1,13 @@
+{
+  "name": "self_loop",
+  "flights": [
+    [0, 0, 100],
+    [0, 1, 200],
+    [1, 2, 100]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 2,
+  "expected": 300,
+  "cities": 3
+}

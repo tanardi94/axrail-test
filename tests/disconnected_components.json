@@ -1,0 +1,12 @@
+{
+  "name": "disconnected_components",
+  "flights": [
+    [0, 1, 100],
+    [2, 3, 100],
+    [4, 5, 100]
+  ],
+  "source": 0,
+  "destination": 3,
+  "max_stops": 5,
+  "expected": -1
+}

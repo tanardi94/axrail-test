@@ -1,0 +1,12 @@
+{
+  "name": "high_stop_limit",
+  "flights": [
+    [0, 1, 100],
+    [1, 2, 100]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 100,
+  "expected": 200,
+  "cities": 3
+}

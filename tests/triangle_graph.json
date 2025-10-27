@@ -1,0 +1,13 @@
+{
+  "name": "triangle_graph",
+  "flights": [
+    [0, 1, 1],
+    [1, 2, 1],
+    [2, 0, 1]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 1,
+  "expected": 2,
+  "cities": 3
+}

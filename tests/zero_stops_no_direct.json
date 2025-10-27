@@ -1,0 +1,12 @@
+{
+  "name": "zero_stops_no_direct",
+  "flights": [
+    [0, 1, 100],
+    [1, 2, 100]
+  ],
+  "source": 0,
+  "destination": 2,
+  "max_stops": 0,
+  "expected": -1,
+  "cities": 3
+}

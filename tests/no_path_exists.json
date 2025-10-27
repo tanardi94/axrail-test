@@ -1,0 +1,12 @@
+{
+  "name": "no_path_exists",
+  "flights": [
+    [0, 1, 100],
+    [2, 3, 100]
+  ],
+  "source": 0,
+  "destination": 3,
+  "max_stops": 2,
+  "expected": -1,
+  "cities": 4
+}

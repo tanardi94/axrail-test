@@ -1,0 +1,8 @@
+{
+  "name": "single_node",
+  "flights": [],
+  "source": 0,
+  "destination": 0,
+  "max_stops": 0,
+  "expected": 0
+}
